@@ -1,27 +1,58 @@
-document.documentElement.classList.add('js');
-const menu = document.querySelector('.menu');
-const nav = document.querySelector('#nav');
-menu.addEventListener('click', () => {
-  const open = nav.classList.toggle('open');
-  menu.setAttribute('aria-expanded', String(open));
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && nav.classList.contains('open')) {
-    nav.classList.remove('open');
-    menu.setAttribute('aria-expanded', 'false');
-    menu.focus();
-  }
-});
-document.querySelector('#year').textContent = new Date().getFullYear();
-if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  document.documentElement.classList.add('animate');
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
+// 1. Responsive navigation
+function setupNavigation() {
+    const menu = document.querySelector('.menu');
+    const nav = document.querySelector('#nav');
+    const dropdowns = Array.from(nav.querySelectorAll('.subteam-menu'));
+    if (!menu || !nav) return;
+    document.documentElement.classList.add('js');
+
+    function setMenu(open) {
+        nav.classList.toggle('open', open);
+        menu.setAttribute('aria-expanded', String(open));
+        if (!open) dropdowns.forEach(dropdown => dropdown.open = false);
+    }
+
+    menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+    document.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        const openDropdown = dropdowns.slice().reverse().find(dropdown => dropdown.open);
+        if (openDropdown) {
+            openDropdown.open = false;
+            openDropdown.querySelector('summary').focus();
+        } else if (nav.classList.contains('open')) {
+            setMenu(false);
+            menu.focus();
+        }
     });
-  });
-  document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+    document.addEventListener('click', event => {
+        dropdowns.forEach(dropdown => {
+            if (!dropdown.contains(event.target)) dropdown.open = false;
+        });
+    });
 }
+
+// 2. Automatically update the copyright year.
+function updateYear() {
+    const year = document.querySelector('#year');
+    if (year) year.textContent = new Date().getFullYear();
+}
+
+// 3. Reveal elements as they enter the viewport.
+function setupReveal() {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+    document.documentElement.classList.add('animate');
+    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+}
+
+// 4. Initialize after HTML is parsed (script uses defer).
+setupNavigation();
+updateYear();
+setupReveal();
