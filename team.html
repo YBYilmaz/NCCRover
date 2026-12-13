@@ -1,59 +1,121 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A multidisciplinary student engineering effort.">
-    <title>The team | Nassau Rover</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-  </head>
-  <body><a class="skip" href="#main">Skip to content</a>
-    <header><a class="brand" href="index.html">NASSAU<span>ROVER</span></a><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-      <nav id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="rover.html">Rover</a><a href="team.html" aria-current="page">Team</a><a href="progress.html">Progress</a><a href="sponsors.html">Sponsors</a><a href="contact.html">Contact</a></nav>
-    </header>
-    <main id="main">
-      <section class="hero ">
-        <div class="hero-inner">
-          <p class="eyebrow">The team / URC 2027</p>
-          <h1>Meet the teams behind The Hephaestus Project</h1>
-          <p class="intro">A multidisciplinary student engineering effort.</p>
-          <div class="actions"></div>
-        </div>
-      </section>
-      <section class="section">
-        <h2>Engineering groups</h2>
-        <div class="cards">
-          <article class="reveal">
-            <h3>Mobility</h3>
-            <p>Chassis, suspension, wheel assemblies and drivetrain.</p>
-          </article>
-          <article class="reveal">
-            <h3>Robotic arm</h3>
-            <p>Manipulation, end effector and mechanical integration.</p>
-          </article>
-          <article class="reveal">
-            <h3>Electrical</h3>
-            <p>Power distribution, motor control and electrical integration.</p>
-          </article>
-          <article class="reveal">
-            <h3>Science</h3>
-            <p>Sample collection, handling and onboard analysis.</p>
-          </article>
-          <article class="reveal">
-            <h3>Communications</h3>
-            <p>Telemetry, software and remote operation.</p>
-          </article>
-        </div>
-      </section>
-      <section class="section">
-        <h2>Meet our members</h2>
-        <p>Member profiles and leadership information will be published after team approval.</p><a class="button" href="contact.html">Get involved</a>
-      </section>
-    </main>
-    <footer><a class="brand" href="index.html">NASSAU<span>ROVER</span></a>
-      <p>Student-led engineering project · Nassau Community College</p>
-      <p>© <span id="year">2026</span> Nassau Rover</p><a href="#main">Back to top ↑</a>
-    </footer>
-  </body>
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="A multidisciplinary student engineering effort." name="description"/>
+        <title>The team | Nassau Rover</title>
+        <link href="style.css" rel="stylesheet"/>
+        <script defer="" src="script.js">
+        </script>
+        <link href="collegiate.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <!-- Shared navigation -->
+        <header>
+            <a class="brand" href="index.html">
+            NCC Engineering Coalition
+            </a>
+            <button aria-controls="nav" aria-expanded="false" class="menu">Menu</button>
+            <nav aria-label="Main navigation" id="nav">
+                <a href="index.html">Home</a>
+                <details class="subteam-menu">
+                    <summary>About</summary>
+                    <div class="subteam-links">
+                        <a href="about.html">About</a>
+                        <a aria-current="page" href="team.html">Team</a>
+                        <a href="rover.html">Rover</a>
+                    </div>
+                </details>
+                <a href="sponsors.html">Sponsors</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <!-- Page content -->
+        <main id="main">
+            <!-- Different disciplines. One mission. -->
+            <section class="hero">
+                <div class="hero-inner">
+                    <p class="eyebrow">The team / URC 2027</p>
+                    <h1>Different disciplines. One mission.</h1>
+                    <p class="intro">A multidisciplinary student engineering effort.</p>
+                    <div class="actions">
+                    </div>
+                </div>
+            </section>
+            <!-- Engineering groups -->
+            <section class="section">
+                <h2>Engineering groups</h2>
+                <div class="discipline-grid">
+                    <a class="discipline" href="mobility.html">
+                        <img alt="Illustrative Chassis &amp; Mobility schematic" src="assets/mobility.svg"/>
+                        <div>
+                            <p class="eyebrow">01 / Mechanical design</p>
+                            <h3>Chassis &amp; Mobility</h3>
+                            <p>Chassis structure, suspension and drivetrain</p>
+                            <span>Explore subteam →</span>
+                        </div>
+                    </a>
+                    <a class="discipline" href="arm.html">
+                        <img alt="Illustrative Robotic Arm schematic" src="assets/arm.svg"/>
+                        <div>
+                            <p class="eyebrow">02 / Robotics &amp; manipulation</p>
+                            <h3>Robotic Arm</h3>
+                            <p>Joint design, actuation and end effectors</p>
+                            <span>Explore subteam →</span>
+                        </div>
+                    </a>
+                    <a class="discipline" href="electrical.html">
+                        <img alt="Illustrative Electrical &amp; Power schematic" src="assets/electrical.svg"/>
+                        <div>
+                            <p class="eyebrow">03 / Electrical engineering</p>
+                            <h3>Electrical &amp; Power</h3>
+                            <p>Power distribution, motor control and protection</p>
+                            <span>Explore subteam →</span>
+                        </div>
+                    </a>
+                    <a class="discipline" href="science.html">
+                        <img alt="Illustrative Science &amp; Laboratory schematic" src="assets/science.svg"/>
+                        <div>
+                            <p class="eyebrow">04 / Scientific instrumentation</p>
+                            <h3>Science &amp; Laboratory</h3>
+                            <p>Sampling, storage and onboard analysis</p>
+                            <span>Explore subteam →</span>
+                        </div>
+                    </a>
+                    <a class="discipline" href="communications.html">
+                        <img alt="Illustrative Communications &amp; Software schematic" src="assets/communications.svg"/>
+                        <div>
+                            <p class="eyebrow">05 / Controls &amp; software</p>
+                            <h3>Communications &amp; Software</h3>
+                            <p>Remote operation, telemetry and communications</p>
+                            <span>Explore subteam →</span>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <!-- Meet our members -->
+            <section class="section">
+                <h2>Meet our members</h2>
+                <p>Member profiles and leadership information will be published after team approval.</p>
+                <a class="button" href="contact.html">Get involved</a>
+            </section>
+        </main>
+        <!-- Shared footer -->
+        <footer>
+            <a class="brand" href="index.html">
+                NASSAU
+                <span>ROVER</span>
+            </a>
+            <p>Student-led engineering project · Nassau Community College</p>
+            <p>
+                ©
+                <span id="year">2026</span>
+                Nassau Rover
+            </p>
+            <a href="#main">Back to top ↑</a>
+        </footer>
+    </body>
 </html>
+
