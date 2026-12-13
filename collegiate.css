@@ -1,0 +1,91 @@
+/* Collegiate layouts and engineering cards */
+
+/* Collegiate rover team expansion — loaded after style.css */
+.group-hero {
+    background: linear-gradient(90deg,#08090b 10%,#08090be8 40%,#08090b22), var(--group-image) right center / auto 100% no-repeat, #101923;
+    min-height: 68vh;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(24px,5vw,80px);
+    align-items: center;
+}
+
+.info-panel {
+    background: #11151a;
+    border-left: 3px solid #a8c5df;
+    padding: 32px;
+}
+
+.discipline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr));
+    gap: 24px;
+}
+
+.discipline {
+    display: block;
+    background: #11151a;
+    border: 1px solid #ffffff26;
+    text-decoration: none;
+    transition: transform .2s,border-color .2s;
+}
+
+.discipline:hover {
+    transform: translateY(-4px);
+    border-color: #a8c5df;
+}
+
+.discipline img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+}
+
+.discipline > div {
+    padding: 24px;
+}
+
+.discipline span {
+    color: #a8c5df;
+    font-weight: bold;
+}
+
+@media (max-width:700px) {
+    .split {
+        grid-template-columns: 1fr;
+    }
+
+    .group-hero {
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .discipline:hover {
+        transform: none;
+    }
+
+}
+
+/* Subteam navigation: native details works without JavaScript. */
+.nav-team { display: flex; align-items: center; gap: 12px; }
+.subteam-menu { position: relative; }
+.subteam-menu summary { cursor: pointer; font-size: .75rem; font-weight: bold; text-transform: uppercase; }
+.subteam-links { position: absolute; top: 100%; right: 0; min-width: 250px; padding: 16px; background: #11151a; border: 1px solid #68798b; }
+.subteam-links a { display: block; padding: 8px; }
+nav a[aria-current="location"] { color: #a8c5df; }
+@media (max-width: 1100px) {
+    header { flex-wrap: wrap; }
+    .menu { display: block; background: none; color: #fff; border: 1px solid #aaa; padding: 8px 14px; }
+    .js nav { display: none; }
+    .js nav.open { display: flex; }
+    nav { width: 100%; flex-wrap: wrap; gap: 15px; max-height: 65vh; overflow: auto; }
+    .nav-team { flex-wrap: wrap; }
+    .subteam-links { position: static; }
+    .hero { padding-top: 180px; }
+}
