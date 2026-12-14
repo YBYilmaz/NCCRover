@@ -89,3 +89,94 @@ nav a[aria-current="location"] { color: #a8c5df; }
     .subteam-links { position: static; }
     .hero { padding-top: 180px; }
 }
+
+/* =========================
+   SPONSORS SECTION
+   ========================= */
+
+.sponsors-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.sponsors-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.sponsors-intro {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    opacity: 0.8;
+}
+
+/* Sponsor grid */
+
+.sponsors-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Individual sponsor card */
+
+.sponsor-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: left;
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+/* Hover effect */
+
+.sponsor-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.09);
+}
+
+/* Sponsor logo */
+
+.sponsor-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    background: white;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.sponsor-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.sponsor-type {
+    font-size: 0.85rem;
+    color: #a0a0a0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sponsor-card p {
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.sponsor-card a {
+    color: #91baff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.sponsor-card a:hover {
+    text-decoration: underline;
+}
+
