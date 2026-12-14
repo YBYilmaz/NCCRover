@@ -38,18 +38,29 @@ function updateYear() {
 }
 
 // 3. Reveal elements as they enter the viewport.
+
+ // 3. Reveal elements when scrolling
 function setupReveal() {
-    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!('IntersectionObserver' in window) ||
+        matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
     const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('visible');
-                observer.unobserve(entry.target);
+            } else {
+                entry.target.classList.remove('visible');
             }
         });
+    }, {
+        threshold: 0.15
     });
+
     document.documentElement.classList.add('animate');
-    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+
+    document.querySelectorAll('.reveal').forEach(element => {
+        observer.observe(element);
+    });
 }
 
 // 4. Initialize after HTML is parsed (script uses defer).
