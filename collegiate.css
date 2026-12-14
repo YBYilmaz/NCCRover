@@ -2,7 +2,16 @@
 
 /* Collegiate rover team expansion — loaded after style.css */
 .group-hero {
-    background: linear-gradient(90deg,#08090b 10%,#08090be8 40%,#08090b22), var(--group-image) right center / auto 100% no-repeat, #101923;
+    background:
+        linear-gradient(
+            90deg,
+            #08090b 5%,
+            #08090be8 30%,
+            #08090b80 60%,
+            #08090b00 100%
+        ),
+        var(--group-image) right center / cover no-repeat;
+
     min-height: 68vh;
 }
 
