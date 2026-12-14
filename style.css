@@ -239,9 +239,18 @@ footer {
     transition: opacity .6s,transform .6s;
 }
 
+/* Scroll reveal animation */
+
+.animate .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
 .animate .reveal.visible {
     opacity: 1;
-    transform: none;
+    transform: translateY(0);
 }
 
 @media (max-width:950px) {
