@@ -4,11 +4,11 @@
 .group-hero {
     background:
         linear-gradient(
-            90deg,
-            #08090b 5%,
-            #08090be8 30%,
-            #08090b80 60%,
-            #08090b00 100%
+            to right,
+            var(--background) 5%,
+            color-mix(in srgb, var(--background) 90%, transparent) 30%,
+            color-mix(in srgb, var(--background) 50%, transparent) 60%,
+            transparent 100%
         ),
         var(--group-image) right center / cover no-repeat;
 
