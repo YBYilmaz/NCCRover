@@ -1,9 +1,13 @@
 // 1. Responsive navigation
 function setupNavigation() {
-    const menu = document.querySelector('.menu');
-    const nav = document.querySelector('#nav');
-    const dropdowns = Array.from(nav.querySelectorAll('.subteam-menu'));
-    if (!menu || !nav) return;
+   const menu = document.querySelector('.menu');
+const nav = document.querySelector('#nav');
+
+if (!menu || !nav) return;
+
+const dropdowns = Array.from(
+    nav.querySelectorAll('.subteam-menu')
+);
     document.documentElement.classList.add('js');
 
     function setMenu(open) {
