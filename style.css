@@ -44,7 +44,7 @@ header {
     justify-content: space-between;
     gap: 24px;
     padding: 20px 5%;
-    background: var(--nassau-blue);
+    background: var(--background);
     border-bottom: 1px solid var(--nassau-orange);
 }
 
