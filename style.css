@@ -44,7 +44,7 @@ header {
 }
 
 .brand span {
-    color: #9eb5ca;
+    color: #f28c28;
     margin-left: 5px;
 }
 
@@ -94,7 +94,7 @@ a:focus-visible,button:focus-visible {
     letter-spacing: .22em;
     text-transform: uppercase;
     font-size: .8rem;
-    color: #a8c5df;
+    color: #f28c28;
     font-weight: bold;
 }
 
