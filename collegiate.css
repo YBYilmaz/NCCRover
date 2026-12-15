@@ -23,8 +23,8 @@
 }
 
 .info-panel {
-    background: #11151a;
-    border-left: 3px solid #a8c5df;
+    background: var(--card-background);
+    border-left: 3px solid var(--nassau-orange);
     padding: 32px;
 }
 
@@ -36,7 +36,7 @@
 
 .discipline {
     display: block;
-    background: #11151a;
+    background: var(--card-background);
     border: 1px solid #ffffff26;
     text-decoration: none;
     transition: transform .2s,border-color .2s;
@@ -44,7 +44,7 @@
 
 .discipline:hover {
     transform: translateY(-4px);
-    border-color: #a8c5df;
+    border-color: var(--nassau-orange);
 }
 
 .discipline img {
@@ -59,7 +59,7 @@
 }
 
 .discipline span {
-    color: #a8c5df;
+    color: var(--nassau-orange);
     font-weight: bold;
 }
 
@@ -85,9 +85,9 @@
 .nav-team { display: flex; align-items: center; gap: 12px; }
 .subteam-menu { position: relative; }
 .subteam-menu summary { cursor: pointer; font-size: .75rem; font-weight: bold; text-transform: uppercase; }
-.subteam-links { position: absolute; top: 100%; right: 0; min-width: 250px; padding: 16px; background: #11151a; border: 1px solid #68798b; }
+.subteam-links { position: absolute; top: 100%; right: 0; min-width: 250px; padding: 16px; background: var(--nassau-blue); border: 1px solid var(--nassau-orange); }
 .subteam-links a { display: block; padding: 8px; }
-nav a[aria-current="location"] { color: #a8c5df; }
+nav a[aria-current="location"] { color: var(--nassau-orange); }
 @media (max-width: 1100px) {
     header { flex-wrap: wrap; }
     .menu { display: block; background: none; color: #fff; border: 1px solid #aaa; padding: 8px 14px; }
@@ -133,7 +133,7 @@ nav a[aria-current="location"] { color: #a8c5df; }
 /* Individual sponsor card */
 
 .sponsor-card {
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--card-background);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 12px;
     padding: 30px;
@@ -146,7 +146,7 @@ nav a[aria-current="location"] { color: #a8c5df; }
 
 .sponsor-card:hover {
     transform: translateY(-6px);
-    background: rgba(255, 255, 255, 0.09);
+    background: var(--nassau-blue);
 }
 
 /* Sponsor logo */
@@ -169,7 +169,7 @@ nav a[aria-current="location"] { color: #a8c5df; }
 
 .sponsor-type {
     font-size: 0.85rem;
-    color: #a0a0a0;
+    color: var(--muted-text);
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -180,7 +180,7 @@ nav a[aria-current="location"] { color: #a8c5df; }
 }
 
 .sponsor-card a {
-    color: #91baff;
+    color: var(--nassau-orange);
     text-decoration: none;
     font-weight: 600;
 }
