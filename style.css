@@ -253,12 +253,6 @@ footer {
     padding: 10px;
 }
 
-.animate .reveal {
-    opacity: 0;
-    transform: translateY(18px);
-    transition: opacity .6s,transform .6s;
-}
-
 /* Scroll reveal animation */
 
 .animate .reveal {
