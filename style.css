@@ -1,3 +1,16 @@
+/* =====================================
+   NASSAU ROVER COLOR PALETTE
+   ===================================== */
+
+:root {
+    --background: #08090b;
+    --nassau-blue: #183b70;
+    --nassau-orange: #f28c28;
+    --card-background: #141a23;
+    --text: #ffffff;
+    --muted-text: #b8c3d2;
+}
+
 /* Original visual identity and shared layout */
 
 * {
