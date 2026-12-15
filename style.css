@@ -92,7 +92,13 @@ a:focus-visible,button:focus-visible {
     display: flex;
     align-items: flex-end;
     padding: 140px 8% 70px;
-    background: linear-gradient(90deg,#08090b 5%,#08090b55),url("assets/terrain.svg") center/cover;
+    background:
+    linear-gradient(
+        to right,
+        var(--background) 5%,
+        transparent 100%
+    ),
+    url("assets/terrain.svg") right center / cover no-repeat;
 }
 
 .hero.home {
