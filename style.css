@@ -232,7 +232,7 @@ h3 {
 }
 
 footer {
-    background: var(--nassau-blue);
+    background: var(--background);
     padding: 40px 8%;
     border-top: 1px solid var(--nassau-orange);
     color: var(--text);
